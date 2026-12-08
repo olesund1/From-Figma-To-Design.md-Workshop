@@ -87,6 +87,7 @@ components:
     rounded: "{rounded.card}"
     padding: "{spacing.lg}"
     width: 360px
+  # 4px marker bar; highlight is never a surface fill or text
   card-featured-highlight:
     backgroundColor: "{colors.highlight}"
     height: 4px
@@ -110,7 +111,7 @@ The palette is built on a lavender primary with black text, a violet accent for 
 - **Secondary (#000000):** Solid black for the secondary button, with white text (`on-secondary`).
 - **Accent (#785AF2):** Violet for action and link text on white surfaces.
 - **Tint (#DEDBFF):** Pale lavender for tags and the disabled button fill.
-- **Highlight (#FFF400):** Yellow reserved for accents. Brand notes say to use it only as a text accent, never as a background.
+- **Highlight (#FFF400):** Yellow reserved for the 4px featured-card marker bar (`card-featured-highlight`). Use it only as that thin marker, never as a surface fill or as text. Yellow on white fails as body copy; a full yellow background is not part of the system.
 - **Background (#F7F7F7):** Page backdrop and the Muted card fill.
 - **Surface (#FFFFFF):** Default card fill.
 - **On-surface (#000000):** Default text color on any surface.
@@ -169,7 +170,7 @@ The shape language is pill-shaped for interactive elements and 24px rounded for 
 - Do use black text on lavender buttons.
 - Do keep one primary button per view.
 - Do use pill buttons and 24px rounded cards consistently.
-- Do use yellow only as a text accent, never as a background.
+- Do use yellow only as a 4px marker bar, never as a surface fill or as text.
 - Don't put white text on lavender. The contrast is about 2.4:1 and fails WCAG AA.
 - Don't mix pill and square buttons on one page.
 - Don't use emoji or text glyphs as icons.
